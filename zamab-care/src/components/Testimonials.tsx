@@ -5,28 +5,28 @@ import { ChevronLeft, ChevronRight, Quote } from 'lucide-react';
 const testimonials = [
   {
     text: "Zamab Care has been a lifeline for our family. The team genuinely cares about our son's wellbeing and has helped him make remarkable progress. We feel like partners in his care journey.",
-    author: 'Mary & Conor D.',
+    author: 'A',
     role: 'Parents of Resident Child',
     emoji: '👨‍👩‍👦',
     stars: 5,
   },
   {
     text: "The professionalism and dedication of every staff member is exceptional. Our daughter has flourished since joining their residential home — she's more confident, happier, and developing every day.",
-    author: 'Patricia O\'Sullivan',
+    author: 'B',
     role: 'Mother of Resident Child',
     emoji: '👩',
     stars: 5,
   },
   {
     text: "As a referring social worker, I consistently recommend Zamab Care. Their person-centred approach, communication with families, and clinical oversight sets them apart from other providers.",
-    author: 'Sinéad Kelly',
+    author: 'C',
     role: 'Senior Social Worker, HSE',
     emoji: '👩‍💼',
     stars: 5,
   },
   {
     text: "The respite service gives us essential breaks knowing our child is in safe, experienced hands. The team always goes above and beyond — the consistency of care is truly remarkable.",
-    author: 'Thomas & Aoife B.',
+    author: 'D',
     role: 'Family Using Respite Services',
     emoji: '👨‍👩‍👧',
     stars: 5,
