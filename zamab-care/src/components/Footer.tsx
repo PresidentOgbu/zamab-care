@@ -3,7 +3,7 @@ import { Link, NavLink } from "react-router-dom";
 import Logo from "../assets/logo.png";
 import {
   HEAD_OFFICE_LINES,
-  KEY_CONTACTS,
+  // KEY_CONTACTS,
   LONGFIELD_LOCATION,
   MAIN_PHONE_DISPLAY,
   MAIN_PHONE_TEL,
@@ -172,7 +172,7 @@ export default function Footer() {
                   <Phone className="w-3.5 h-3.5 text-cyan-400" />
                   {MAIN_PHONE_DISPLAY}
                 </a>
-                {KEY_CONTACTS.map((c) => (
+                {/* {KEY_CONTACTS.map((c) => (
                   <div key={c.id}>
                     <div className="text-white/70 text-xs font-semibold uppercase tracking-wider">
                       {c.role}
@@ -187,7 +187,7 @@ export default function Footer() {
                       </a>
                     ) : null}
                   </div>
-                ))}
+                ))} */}
               </div>
             </div>
 
